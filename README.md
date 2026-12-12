@@ -16,22 +16,23 @@ I am a final year B.Tech CSE student at JECRC University, Jaipur, specialising i
 
 | Project | What it does | Tech |
 |---|---|---|
+| [Netrasaathi](https://netrasaathi-app.vercel.app) | AI learning assistant for visually impaired students. They upload study material, and it reads pages and diagrams aloud in simple language. Live demo. | TypeScript, OpenAI API |
 | [HeartSpan](https://heartspan.onrender.com/) | Heart risk screening from 13 health inputs. Base model reached 91.67% accuracy on the Cleveland dataset. Live demo. | Python, Scikit-learn, Flask |
 | [ShieldCheck](https://shieldcheck-gih5.onrender.com/) | Scans URLs and emails and gives a phishing risk score using domain age, SSL and VirusTotal. Live demo. | Python, Flask, VirusTotal, WHOIS |
 | [ThreatLens](https://github.com/ishikajaiswal657/threatlens) | Finds suspicious logins in 52,403 simulated login events using SQL, with a Power BI dashboard. | Python, PostgreSQL, Power BI |
 | [Spotify Genre Segmentation](https://github.com/ishikajaiswal657/Spotify_Songs_Genre_Segmentation_Recommendation_System) | Groups 30,000+ Spotify tracks into clusters by energy, danceability and acousticness. | Python, K-Means, Pandas |
 | [Jarvis Voice Assistant](https://github.com/ishikajaiswal657/Jarvis-Voice-Assistant) | Voice assistant using speech-to-text, GPT-3.5 and text-to-speech. | Python, GPT-3.5 |
-| [Auto Reply Bot](https://github.com/ishikajaiswal657/Auto_Reply_Bot) | Replies to messages automatically using desktop automation and an AI persona. | Python, PyAutoGUI |
 
-More: [Network Packet Analyzer](https://github.com/ishikajaiswal657/Network_Packet_Analyzer) and [Cyber Forensic URL Analyzer](https://github.com/ishikajaiswal657/cyber-forensic-url-analyzer).
+More: [Netrasaathi repo](https://github.com/ishikajaiswal657/Netrasaathi), [Auto Reply Bot](https://github.com/ishikajaiswal657/Auto_Reply_Bot), [Network Packet Analyzer](https://github.com/ishikajaiswal657/Network_Packet_Analyzer) and [Cyber Forensic URL Analyzer](https://github.com/ishikajaiswal657/cyber-forensic-url-analyzer).
 
 ## Skills
 
 | Area | Skills |
 |---|---|
-| Languages | Python, SQL, C, C++, Java, JavaScript, HTML, CSS |
+| Languages | Python, SQL, C, C++, Java, JavaScript, TypeScript, HTML, CSS |
 | Machine Learning and Data | Scikit-learn, Pandas, NumPy, Jupyter, PostgreSQL, MySQL, Power BI |
 | Web | Flask, HTML, CSS, JavaScript |
+| AI | OpenAI API, speech-to-text, text-to-speech |
 | Security | Network security, log analysis, vulnerability assessment, Wireshark, Nmap, digital forensics |
 | Tools | Git, GitHub, Linux, VS Code |
 
